@@ -1,6 +1,6 @@
 # Assassin's Creed — PC Game Repair
 
-A community repair and compatibility project for the **PC version of Assassin's Creed II**. The goal is to document reproducible fixes, improve display configuration on modern Windows versions, and investigate capture/overlay compatibility without making unnecessary changes to the original game.
+A community repair and compatibility project for the **PC version of Assassin's Creed**. The goal is to document reproducible fixes, improve display configuration on modern Windows versions, and investigate capture/overlay compatibility without making unnecessary changes to the original game.
 
 > **Project status: Done.** Please make backups before applying anything.
 
